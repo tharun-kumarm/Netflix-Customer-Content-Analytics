@@ -86,6 +86,7 @@ SQL queries were used to analyze:
 - Customer engagement and content performance.
 
 ## Tableau Dashboards
+
 ## Dashboard Screenshots
 
 ### Dashboard 1 – Netflix Analytics Overview
