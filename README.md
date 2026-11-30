@@ -86,6 +86,19 @@ SQL queries were used to analyze:
 - Customer engagement and content performance.
 
 ## Tableau Dashboards
+## Dashboard Screenshots
+
+### Dashboard 1 – Netflix Analytics Overview
+
+![Dashboard 1](Tableau/Dashboard_1.png)
+
+### Dashboard 2 – Netflix Customer & Subscription Insights
+
+![Dashboard 2](Tableau/Dashboard_2.png)
+
+### Dashboard 3 – Netflix Content Performance Analysis
+
+![Dashboard 3](Tableau/Dashboard_3.png)
 
 Three interactive dashboards were developed using Tableau Public.
 
