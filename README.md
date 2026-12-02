@@ -87,31 +87,23 @@ SQL queries were used to analyze:
 
 ## Tableau Dashboards
 
-## Dashboard Screenshots
+Three interactive dashboards were developed using Tableau Public.
 
 ### Dashboard 1 – Netflix Analytics Overview
 
 ![Dashboard 1](Tableau/Dashboard_1.png)
 
-### Dashboard 2 – Netflix Customer & Subscription Insights
-
-![Dashboard 2](Tableau/Dashboard_2.png)
-
-### Dashboard 3 – Netflix Content Performance Analysis
-
-![Dashboard 3](Tableau/Dashboard_3.png)
-
-Three interactive dashboards were developed using Tableau Public.
-
-### Dashboard 1 – Netflix Analytics Overview
-
 Provides an overall view of customer information, content distribution, countries and release-year trends.
 
 ### Dashboard 2 – Netflix Customer & Subscription Insights
 
+![Dashboard 2](Tableau/Dashboard_2.png)
+
 Analyzes customer demographics, subscription types, viewing behaviour and engagement patterns.
 
 ### Dashboard 3 – Netflix Content Performance Analysis
+
+![Dashboard 3](Tableau/Dashboard_3.png)
 
 Explores Movies vs TV Shows, genre distribution, customer ratings, most-watched titles and content addition trends.
 
