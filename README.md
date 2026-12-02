@@ -87,6 +87,16 @@ SQL queries were used to analyze:
 
 ## Tableau Dashboards
 
+## Live Tableau Dashboards
+
+Explore the interactive dashboards published on Tableau Public:
+
+1. [Netflix Analytics Overview](https://public.tableau.com:9443/views/NetflixCustomerContentAnalytics/NETFLIXANALYTICSOVERVIEW)
+
+2. [Netflix Customer & Subscription Insights](https://public.tableau.com:9443/views/NetflixCustomerSubscriptionInsights/NETFLIXCUSTOMERSUBSCRIPTIONINSIGHTS)
+
+3. [Netflix Content Performance Analysis](https://public.tableau.com:9443/views/NetflixContentPerformanceAnalysis_17962250432660/NETFLIXCONTENTPERFORMANCEANALYSIS)
+
 Three interactive dashboards were developed using Tableau Public.
 
 ### Dashboard 1 – Netflix Analytics Overview
